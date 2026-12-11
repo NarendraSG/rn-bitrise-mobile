@@ -1,0 +1,19 @@
+format_version: ' ci/1.0'
+default_step_lib_source: https://github.com/bitrise-io/bitrise-steplib.git
+project_type: other
+
+workflows:
+  primary:
+    description: Install dependencies and validate TypeScript.
+    steps:
+    - npm:
+        title: Install dependencies
+        inputs:
+        - command: install
+    - script:
+        title: TypeScript check
+        inputs:
+        - content: |
+            #!/usr/bin/env bash
+            set -e
+            npm run typecheck
