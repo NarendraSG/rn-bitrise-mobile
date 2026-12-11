@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "RN Bitrise Mobile",
+    "slug": "rn-bitrise-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B1020"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.narendrasg.rnbitrise"
+    },
+    "android": {
+      "package": "com.narendrasg.rnbitrise",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1020"
+      }
+    }
+  }
+}
